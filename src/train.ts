@@ -1,5 +1,24 @@
 console.log("hello world");
 
+//  N-TASK
+
+function palindromCheck(soz: string): boolean {
+  let teskari = "";
+
+  for (let i = soz.length - 1; i >= 0; i--) {
+    teskari = teskari + soz[i];
+  }
+
+  if (soz === teskari) {
+    return true;
+  } else {
+    return false;
+  }
+}
+
+console.log(palindromCheck("dad")); // J: true
+console.log(palindromCheck("son")); // J: false
+
 // M-TASK
 
 function kvadrat(numbers: number[]) {
