@@ -9,49 +9,63 @@
 
 */
 
+//**   P- TASK */
+
+function objectToArray(obj: any) {
+  let result: any[] = [];
+
+  for (let key in obj) {
+    result.push([key, obj[key]]);
+  }
+
+  return result;
+}
+
+console.log(objectToArray({ a: 10, b: 20 }));
+
 // O-TASK
 
 // Shunday function yozing, u har xil valuelardan iborat array qabul qilsin va array ichidagi sonlar yigindisini hisoblab chiqqan javobni qaytarsin. MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]) return 45.
 
-function calculateSumOfNumbers(arr: any[]): number {
-  let sum = 0;
+// function calculateSumOfNumbers(arr: any[]): number {
+//   let sum = 0;
 
-  for (let i = 0; i < arr.length; i++) {
-    if (typeof arr[i] === "number") {
-      sum = sum + arr[i];
-    }
-  }
+//   for (let i = 0; i < arr.length; i++) {
+//     if (typeof arr[i] === "number") {
+//       sum = sum + arr[i];
+//     }
+//   }
 
-  return sum;
-}
+//   return sum;
+// }
 
-console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35])); // 45
+// console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35])); // 45
 
 //  N-TASK
 
-function palindromCheck(soz: string): boolean {
-  let teskari = "";
+// function palindromCheck(soz: string): boolean {
+//   let teskari = "";
 
-  for (let i = soz.length - 1; i >= 0; i--) {
-    teskari = teskari + soz[i];
-  }
+//   for (let i = soz.length - 1; i >= 0; i--) {
+//     teskari = teskari + soz[i];
+//   }
 
-  if (soz === teskari) {
-    return true;
-  } else {
-    return false;
-  }
-}
+//   if (soz === teskari) {
+//     return true;
+//   } else {
+//     return false;
+//   }
+// }
 
-console.log(palindromCheck("dad")); // J: true
-console.log(palindromCheck("son")); // J: false
+// console.log(palindromCheck("dad")); // J: true
+// console.log(palindromCheck("son")); // J: false
 
-// M-TASK
+// // M-TASK
 
-function kvadrat(numbers: number[]) {
-  return numbers.map((num) => {
-    return { number: num, square: num * num };
-  });
-}
+// function kvadrat(numbers: number[]) {
+//   return numbers.map((num) => {
+//     return { number: num, square: num * num };
+//   });
+// }
 
-console.log(kvadrat([1, 2, 3]));
+// console.log(kvadrat([1, 2, 3]));
