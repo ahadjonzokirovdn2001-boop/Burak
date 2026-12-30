@@ -49,8 +49,7 @@ class MemberService {
       throw new Errors(HttpCode.UNAUTHORIZED, Message.WRONG_PASSWORD);
     }
 
-    console.log("member:", member);
-    return member;
+    return await this.memberModel.findById(member._id).exec();
   }
 }
 
