@@ -19,7 +19,7 @@ app.set("views", path.join(__dirname, "views")); // view sifatida ejs ni ishlati
 app.set("view engine", "ejs");
 
 /** 4-ROUTERS */
-app.use("/admin", routerAdmin); // SSR: EJS
+app.use("/admin", routerAdmin); // SSR
 app.use("/", router); // SPA: REACT     // Middleware Design Pattern
 
 export default app;
