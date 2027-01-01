@@ -9,19 +9,36 @@
 
 */
 
-//**   P- TASK */
+// //**Q-TASK
 
-function objectToArray(obj: any) {
-  let result: any[] = [];
+// Shunday function yozing, u 2 ta parametrgga ega bolib birinchisi object, ikkinchisi string. Agar string parametr objectni propertysi bolsa true bolmasa false qaytarsin. MASALAN: hasProperty({name: "BMW", model: "M3"}, "model") return true; hasProperty({name: "BMW", model: "M3"}, "year") return false.
 
-  for (let key in obj) {
-    result.push([key, obj[key]]);
+function hasProperty(obj: object, key: string): boolean {
+  for (let property in obj) {
+    if (property === key) {
+      return true;
+    }
   }
-
-  return result;
+  return false;
 }
 
-console.log(objectToArray({ a: 10, b: 20 }));
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model")); // javoblar: true
+console.log(hasProperty({ name: "BMW", model: "M3" }, "year")); // javoblar: false
+
+//*************************************************************** */
+// //**   P- TASK */
+
+// function objectToArray(obj: any) {
+//   let result: any[] = [];
+
+//   for (let key in obj) {
+//     result.push([key, obj[key]]);
+//   }
+
+//   return result;
+// }
+
+// console.log(objectToArray({ a: 10, b: 20 }));
 
 // O-TASK
 
